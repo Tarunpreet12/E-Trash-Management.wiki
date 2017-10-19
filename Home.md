@@ -64,3 +64,6 @@ Other Users
 Can receive any number of shipments of e-waste from the fictional company. Can send a message to any of the listed companies.
 
 API: Google Map APIs and mock payments APIs from stripe.
+
+
+![](https://github.com/Tarunpreet12/E-Trash-Management/blob/master/Project.png)
