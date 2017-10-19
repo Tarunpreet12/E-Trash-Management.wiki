@@ -66,4 +66,3 @@ Can receive any number of shipments of e-waste from the fictional company. Can s
 API: Google Map APIs and mock payments APIs from stripe.
 
 
-![](https://github.com/Tarunpreet12/E-Trash-Management/blob/master/Project.png)
